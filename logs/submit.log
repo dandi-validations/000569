@@ -1,0 +1,524 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T02:18:11+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T02:18:11+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 000569 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000569 --output ./derivatives bash './code/run.sh' '.' '000569' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000569/draft/dandiset.yaml?versionId=bqMHAdUX0XGPmEYxVTX1Cag6JsLJSh3K'"...
+2026-12-13T02:18:11+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000569 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223022017_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1216132605/sub-1216132605_ses-1216178721_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223043448_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223050946_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223050885_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223057941_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223069347_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223075016_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223240845_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223257956_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1214579789/sub-1214579789_ses-1214626483_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1214579789/sub-1214579789_ses-1214621812_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223032670_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223032714_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1214579789/sub-1214579789_ses-1214622236_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223072279_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223067925_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223216141_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223193867_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223239507_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223266236_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223466043_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223524258_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223056539_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223246864_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223274165_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223065636_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223230447_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223245489_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223751280_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1229448755/sub-1229448755_ses-1229726699_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1229448755/sub-1229448755_ses-1231234526_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1229448755/sub-1229448755_ses-1231236649_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1244263408/sub-1244263408_ses-1245573184_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223266741_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1244263408/sub-1244263408_ses-1245582702_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1246007072/sub-1246007072_ses-1246171824_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223472584_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223780485_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1223010848/sub-1223010848_ses-1223784745_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1229448755/sub-1229448755_ses-1229697792_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1229448755/sub-1229448755_ses-1229729186_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1229448755/sub-1229448755_ses-1231220321_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1244263408/sub-1244263408_ses-1244377141_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1253938349/sub-1253938349_ses-1256380088_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1229448755/sub-1229448755_ses-1231252692_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1244263408/sub-1244263408_ses-1244527847_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1244263408/sub-1244263408_ses-1245856800_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1253938349/sub-1253938349_ses-1254033693_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1253938349/sub-1253938349_ses-1256367067_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1244263408/sub-1244263408_ses-1245591661_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1253938349/sub-1253938349_ses-1254008145_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1253938349/sub-1253938349_ses-1256351608_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1253938349/sub-1253938349_ses-1256357783_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1253938349/sub-1253938349_ses-1256601748_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1253938349/sub-1253938349_ses-1256616986_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1253938349/sub-1253938349_ses-1256626376_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1256313642/sub-1256313642_ses-1256432717_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1256313642/sub-1256313642_ses-1256469559_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1256313642/sub-1256313642_ses-1257726371_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1244263408/sub-1244263408_ses-1245868071_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1253938349/sub-1253938349_ses-1256400893_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1256313642/sub-1256313642_ses-1257720395_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1258167132_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1253938349/sub-1253938349_ses-1256619665_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1253938349/sub-1253938349_ses-1256624472_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1253938349/sub-1253938349_ses-1256644993_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1256313642/sub-1256313642_ses-1256446193_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1256313642/sub-1256313642_ses-1256468441_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1256313642/sub-1256313642_ses-1257774268_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1256313642/sub-1256313642_ses-1257758173_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1256313642/sub-1256313642_ses-1257745417_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1256313642/sub-1256313642_ses-1256446225_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1256313642/sub-1256313642_ses-1257738494_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1256313642/sub-1256313642_ses-1257781170_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1258170140_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1258191718_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1258198439_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1258207076_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1260974189_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1260848566_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1256313642/sub-1256313642_ses-1257787146_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1256313642/sub-1256313642_ses-1257812670_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1260210354_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1260767591_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1260317674_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1260789843_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1261009002_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1261030646_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1261411167_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1261453570_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1261463287_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1258234928_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1258199441_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1260169255_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1260835742_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1260867040_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1261763003_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1261483652_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1260812463_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1261435877_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1261476169_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000569/sub-1257702203/sub-1257702203_ses-1261802117_icephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 103)
+Registered 103 of 103 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000569 (--missing-file-content=stream, -J 8) ===
+2026-12-13 02:18:18,849 [    INFO] Validating 103 files
+2026-12-13 02:18:34,379 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:18:36,090 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:18:36,353 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:18:36,541 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:18:36,774 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:18:36,919 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:18:37,964 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:18:38,467 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:18:40,455 [    INFO] [1/103] sub-1229448755/sub-1229448755_ses-1229729186_icephys.nwb: 17 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:18:43,230 [    INFO] [2/103] sub-1229448755/sub-1229448755_ses-1231236649_icephys.nwb: 19 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:18:43,497 [    INFO] [3/103] sub-1229448755/sub-1229448755_ses-1231234526_icephys.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:18:44,222 [    INFO] [4/103] sub-1229448755/sub-1229448755_ses-1229726699_icephys.nwb: 30 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:18:45,147 [    INFO] [5/103] sub-1229448755/sub-1229448755_ses-1231252692_icephys.nwb: 17 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:18:46,020 [    INFO] [6/103] sub-1229448755/sub-1229448755_ses-1229697792_icephys.nwb: 15 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:18:46,871 [    INFO] [7/103] sub-1229448755/sub-1229448755_ses-1231220321_icephys.nwb: 27 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:18:47,535 [    INFO] [8/103] sub-1256313642/sub-1256313642_ses-1257738494_icephys.nwb: 31 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:18:53,916 [    INFO] [9/103] sub-1256313642/sub-1256313642_ses-1256469559_icephys.nwb: 17 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:18:56,133 [    INFO] [10/103] sub-1256313642/sub-1256313642_ses-1257774268_icephys.nwb: 22 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:18:57,231 [    INFO] [11/103] sub-1256313642/sub-1256313642_ses-1257781170_icephys.nwb: 17 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:18:57,818 [    INFO] [12/103] sub-1256313642/sub-1256313642_ses-1257720395_icephys.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:00,965 [    INFO] [13/103] sub-1256313642/sub-1256313642_ses-1257787146_icephys.nwb: 19 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:03,290 [    INFO] [14/103] sub-1256313642/sub-1256313642_ses-1257745417_icephys.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:07,679 [    INFO] [15/103] sub-1256313642/sub-1256313642_ses-1256446225_icephys.nwb: 19 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:10,874 [    INFO] [16/103] sub-1256313642/sub-1256313642_ses-1256446193_icephys.nwb: 27 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:12,725 [    INFO] [17/103] sub-1256313642/sub-1256313642_ses-1257758173_icephys.nwb: 19 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:13,389 [    INFO] [18/103] sub-1256313642/sub-1256313642_ses-1257812670_icephys.nwb: 18 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:15,569 [    INFO] [19/103] sub-1256313642/sub-1256313642_ses-1257726371_icephys.nwb: 26 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:15,909 [    INFO] [20/103] sub-1246007072/sub-1246007072_ses-1246171824_icephys.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:16,653 [    INFO] [21/103] sub-1256313642/sub-1256313642_ses-1256432717_icephys.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:17,502 [    INFO] [22/103] sub-1256313642/sub-1256313642_ses-1256468441_icephys.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:25,825 [    INFO] [23/103] sub-1253938349/sub-1253938349_ses-1256351608_icephys.nwb: 29 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:27,404 [    INFO] [24/103] sub-1253938349/sub-1253938349_ses-1256367067_icephys.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:27,614 [    INFO] [25/103] sub-1253938349/sub-1253938349_ses-1256619665_icephys.nwb: 18 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:29,088 [    INFO] [26/103] sub-1253938349/sub-1253938349_ses-1256626376_icephys.nwb: 26 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:31,231 [    INFO] [27/103] sub-1253938349/sub-1253938349_ses-1256357783_icephys.nwb: 17 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:34,483 [    INFO] [28/103] sub-1253938349/sub-1253938349_ses-1256616986_icephys.nwb: 24 issues
+2026-12-13 02:19:34,726 [    INFO] [29/103] sub-1253938349/sub-1253938349_ses-1256624472_icephys.nwb: 23 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:39,774 [    INFO] [30/103] sub-1253938349/sub-1253938349_ses-1256400893_icephys.nwb: 23 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:40,423 [    INFO] [31/103] sub-1253938349/sub-1253938349_ses-1256380088_icephys.nwb: 18 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:42,459 [    INFO] [32/103] sub-1253938349/sub-1253938349_ses-1256601748_icephys.nwb: 24 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:46,347 [    INFO] [33/103] sub-1253938349/sub-1253938349_ses-1254008145_icephys.nwb: 31 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:47,002 [    INFO] [34/103] sub-1253938349/sub-1253938349_ses-1254033693_icephys.nwb: 16 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:49,151 [    INFO] [35/103] sub-1244263408/sub-1244263408_ses-1245856800_icephys.nwb: 19 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:50,403 [    INFO] [36/103] sub-1253938349/sub-1253938349_ses-1256644993_icephys.nwb: 38 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:19:53,053 [    INFO] [37/103] sub-1244263408/sub-1244263408_ses-1244377141_icephys.nwb: 19 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:01,553 [    INFO] [38/103] sub-1244263408/sub-1244263408_ses-1245573184_icephys.nwb: 21 issues
+2026-12-13 02:20:01,554 [    INFO] [39/103] sub-1244263408/sub-1244263408_ses-1245582702_icephys.nwb: 18 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:02,938 [    INFO] [40/103] sub-1244263408/sub-1244263408_ses-1245591661_icephys.nwb: 25 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:03,831 [    INFO] [41/103] sub-1223010848/sub-1223010848_ses-1223050946_icephys.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:06,807 [    INFO] [42/103] sub-1244263408/sub-1244263408_ses-1244527847_icephys.nwb: 25 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:09,729 [    INFO] [43/103] sub-1223010848/sub-1223010848_ses-1223032714_icephys.nwb: 29 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:13,604 [    INFO] [44/103] sub-1244263408/sub-1244263408_ses-1245868071_icephys.nwb: 25 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:16,430 [    INFO] [45/103] sub-1223010848/sub-1223010848_ses-1223193867_icephys.nwb: 27 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:22,902 [    INFO] [46/103] sub-1223010848/sub-1223010848_ses-1223067925_icephys.nwb: 17 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:24,141 [    INFO] [47/103] sub-1223010848/sub-1223010848_ses-1223216141_icephys.nwb: 18 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:27,583 [    INFO] [48/103] sub-1223010848/sub-1223010848_ses-1223751280_icephys.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:28,659 [    INFO] [49/103] sub-1223010848/sub-1223010848_ses-1223057941_icephys.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:29,378 [    INFO] [50/103] sub-1223010848/sub-1223010848_ses-1223274165_icephys.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:31,390 [    INFO] [51/103] sub-1223010848/sub-1223010848_ses-1223257956_icephys.nwb: 25 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:33,398 [    INFO] [52/103] sub-1223010848/sub-1223010848_ses-1223266741_icephys.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:36,744 [    INFO] [53/103] sub-1223010848/sub-1223010848_ses-1223245489_icephys.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:37,957 [    INFO] [54/103] sub-1223010848/sub-1223010848_ses-1223050885_icephys.nwb: 18 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:38,705 [    INFO] [55/103] sub-1223010848/sub-1223010848_ses-1223466043_icephys.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:42,349 [    INFO] [56/103] sub-1223010848/sub-1223010848_ses-1223230447_icephys.nwb: 17 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:44,701 [    INFO] [57/103] sub-1223010848/sub-1223010848_ses-1223784745_icephys.nwb: 19 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:45,861 [    INFO] [58/103] sub-1223010848/sub-1223010848_ses-1223266236_icephys.nwb: 19 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:45,987 [    INFO] [59/103] sub-1223010848/sub-1223010848_ses-1223069347_icephys.nwb: 24 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:48,572 [    INFO] [60/103] sub-1223010848/sub-1223010848_ses-1223072279_icephys.nwb: 16 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:52,062 [    INFO] [61/103] sub-1223010848/sub-1223010848_ses-1223043448_icephys.nwb: 22 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:53,736 [    INFO] [62/103] sub-1223010848/sub-1223010848_ses-1223056539_icephys.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:55,150 [    INFO] [63/103] sub-1223010848/sub-1223010848_ses-1223065636_icephys.nwb: 31 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:20:58,332 [    INFO] [64/103] sub-1223010848/sub-1223010848_ses-1223022017_icephys.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:00,306 [    INFO] [65/103] sub-1223010848/sub-1223010848_ses-1223780485_icephys.nwb: 22 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:03,496 [    INFO] [66/103] sub-1223010848/sub-1223010848_ses-1223472584_icephys.nwb: 13 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:06,955 [    INFO] [67/103] sub-1223010848/sub-1223010848_ses-1223032670_icephys.nwb: 22 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:07,353 [    INFO] [68/103] sub-1223010848/sub-1223010848_ses-1223524258_icephys.nwb: 17 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:09,211 [    INFO] [69/103] sub-1223010848/sub-1223010848_ses-1223240845_icephys.nwb: 25 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:12,986 [    INFO] [70/103] sub-1223010848/sub-1223010848_ses-1223246864_icephys.nwb: 23 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:13,312 [    INFO] [71/103] sub-1223010848/sub-1223010848_ses-1223239507_icephys.nwb: 25 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:20,019 [    INFO] [72/103] sub-1223010848/sub-1223010848_ses-1223075016_icephys.nwb: 28 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:20,359 [    INFO] [73/103] sub-1257702203/sub-1257702203_ses-1260317674_icephys.nwb: 19 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:23,756 [    INFO] [74/103] sub-1257702203/sub-1257702203_ses-1261453570_icephys.nwb: 28 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:31,653 [    INFO] [75/103] sub-1257702203/sub-1257702203_ses-1261030646_icephys.nwb: 24 issues
+2026-12-13 02:21:31,830 [    INFO] [76/103] sub-1257702203/sub-1257702203_ses-1258234928_icephys.nwb: 22 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:32,556 [    INFO] [77/103] sub-1257702203/sub-1257702203_ses-1261763003_icephys.nwb: 29 issues
+2026-12-13 02:21:32,672 [    INFO] [78/103] sub-1257702203/sub-1257702203_ses-1258198439_icephys.nwb: 23 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:33,073 [    INFO] [79/103] sub-1257702203/sub-1257702203_ses-1260974189_icephys.nwb: 18 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:35,440 [    INFO] [80/103] sub-1257702203/sub-1257702203_ses-1261009002_icephys.nwb: 13 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:35,783 [    INFO] [81/103] sub-1257702203/sub-1257702203_ses-1260789843_icephys.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:36,066 [    INFO] [82/103] sub-1257702203/sub-1257702203_ses-1258167132_icephys.nwb: 32 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:46,470 [    INFO] [83/103] sub-1257702203/sub-1257702203_ses-1261476169_icephys.nwb: 29 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:46,865 [    INFO] [84/103] sub-1257702203/sub-1257702203_ses-1261411167_icephys.nwb: 19 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:54,277 [    INFO] [85/103] sub-1257702203/sub-1257702203_ses-1258170140_icephys.nwb: 19 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:56,571 [    INFO] [86/103] sub-1257702203/sub-1257702203_ses-1260169255_icephys.nwb: 31 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:58,587 [    INFO] [87/103] sub-1257702203/sub-1257702203_ses-1258199441_icephys.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:21:59,846 [    INFO] [88/103] sub-1257702203/sub-1257702203_ses-1258207076_icephys.nwb: 23 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:22:04,791 [    INFO] [89/103] sub-1257702203/sub-1257702203_ses-1260867040_icephys.nwb: 23 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:22:05,111 [    INFO] [90/103] sub-1257702203/sub-1257702203_ses-1261463287_icephys.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:22:05,665 [    INFO] [91/103] sub-1257702203/sub-1257702203_ses-1261435877_icephys.nwb: 35 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:22:09,919 [    INFO] [92/103] sub-1257702203/sub-1257702203_ses-1261483652_icephys.nwb: 42 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:22:12,307 [    INFO] [93/103] sub-1257702203/sub-1257702203_ses-1260812463_icephys.nwb: 35 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:22:16,060 [    INFO] [94/103] sub-1257702203/sub-1257702203_ses-1260767591_icephys.nwb: 26 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:22:19,530 [    INFO] [95/103] sub-1257702203/sub-1257702203_ses-1261802117_icephys.nwb: 15 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:22:20,848 [    INFO] [96/103] sub-1257702203/sub-1257702203_ses-1260210354_icephys.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:22:24,327 [    INFO] [97/103] sub-1257702203/sub-1257702203_ses-1260835742_icephys.nwb: 23 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:22:24,779 [    INFO] [98/103] sub-1257702203/sub-1257702203_ses-1260848566_icephys.nwb: 22 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:22:27,274 [    INFO] [99/103] sub-1214579789/sub-1214579789_ses-1214626483_icephys.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:22:29,049 [    INFO] [100/103] sub-1257702203/sub-1257702203_ses-1258191718_icephys.nwb: 29 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:22:33,312 [    INFO] [101/103] sub-1214579789/sub-1214579789_ses-1214621812_icephys.nwb: 16 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:22:40,653 [    INFO] [102/103] sub-1216132605/sub-1216132605_ses-1216178721_icephys.nwb: 33 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:22:45,766 [    INFO] [103/103] sub-1214579789/sub-1214579789_ses-1214622236_icephys.nwb: 38 issues
+2026-12-13 02:22:47,461 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 2436
+By severity:
+  ERROR: 927
+  WARNING: 1406
+  INFO: 103
+By validator:
+  nwbinspector: 1406
+  pynwb: 927
+  dandi: 103
+By standard:
+  N/A: 1406
+  NWB: 927
+  DANDI-LAYOUT: 103
+2026-12-13 02:22:47,464 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.18.16Z-3917.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-13 02:22:48,312 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.22.48Z-27864.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000569/000569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000569/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T02:22:52+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 000569 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000569 --output ./derivatives bash './code/run.sh' '.' '000569' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000569/draft/dandiset.yaml?versionId=bqMHAdUX0XGPmEYxVTX1Cag6JsLJSh3K'
+Log files location: ./logs/duct_
+Wall Clock Time: 281.011 sec
+Memory Peak Usage (RSS): 4.3 GB
+Memory Average Usage (RSS): 3.5 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 109.9 GB
+Memory Peak Percentage: 24.70%
+Memory Average Percentage: 20.13%
+CPU Peak Usage: 487.80%
+Average CPU Usage: 181.62%
+
